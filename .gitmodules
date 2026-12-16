@@ -1,0 +1,6 @@
+[submodule "ApiPresupuestos"]
+	path = ApiPresupuestos
+	url = git@github.com:Cydonian10/ApiPresupuestos.git
+[submodule "WebPresupuestos"]
+	path = WebPresupuestos
+	url = git@github.com:Cydonian10/WebRepository.git
